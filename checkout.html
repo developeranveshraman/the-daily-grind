@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | The Daily Grind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="cart.js" defer></script>
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="index.html" class="brand" aria-label="The Daily Grind Home"><img src="assets/image/logo.webp" alt="The Daily Grind" class="brand-logo" /></a>
+      <a href="index.html#menu-section" class="btn btn-outline">&larr; Back to Menu</a>
+    </nav>
+  </header>
+
+  <main class="container checkout">
+    <h1>Checkout</h1>
+
+    <div id="checkout-layout" class="checkout-grid">
+      <form id="checkout-form" class="co-card" novalidate>
+        <h2>Your details</h2>
+        <label>Name *<input name="name" autocomplete="name" required /></label>
+        <label>Mobile number *<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required /></label>
+        <label>Email (optional)<input name="email" type="email" autocomplete="email" /></label>
+
+        <fieldset><legend>Order type</legend>
+          <label class="opt"><input type="radio" name="order_type" value="Pickup" checked /> Pickup</label>
+          <label class="opt"><input type="radio" name="order_type" value="Dine-in" /> Dine-in</label>
+        </fieldset>
+        <label id="table-field" hidden>Table number *<input name="table" /></label>
+
+        <fieldset><legend>Payment</legend>
+          <label class="opt"><input type="radio" name="payment" value="Pay at counter" checked /> Pay at counter</label>
+          <label class="opt"><input type="radio" name="payment" value="UPI on pickup" /> UPI on pickup</label>
+        </fieldset>
+
+        <label>Notes for the kitchen<textarea name="notes" rows="2" placeholder="Less sugar, extra hot, allergies…"></textarea></label>
+        <p id="form-error" class="form-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary">Place order</button>
+      </form>
+
+      <aside class="co-card" aria-label="Order summary">
+        <h2>Order summary</h2>
+        <div id="co-lines"></div>
+        <p class="co-row"><span>Includes GST (5%)</span><span id="co-gst">₹0</span></p>
+        <p class="co-row co-total"><span>Total</span><strong id="co-total">₹0</strong></p>
+        <a href="index.html#menu-section" class="co-link">+ Add more items</a>
+      </aside>
+    </div>
+
+    <section id="order-done" class="co-card order-done" hidden aria-live="polite">
+      <h2>Order confirmed 🎉</h2>
+      <p>Order ID: <strong id="done-id"></strong></p>
+      <p id="done-msg"></p>
+      <a href="index.html" class="btn btn-primary">Back to home</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>&copy; 2026 The Daily Grind. All rights reserved.</p><p>Bidholi, Dehradun, Uttarakhand &bull; Est. 2026</p></div></footer>
+</body>
+</html>
