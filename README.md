@@ -148,7 +148,7 @@ UPES School of Computer Science · AITO AI Literacy Programme 2026–27
 
 | Member | Owns |
 |---|---|
-| **Anvesh Raman** (Group Lead) | `server.js`,`cart.js`,`checkout.js`,`checkout.html`, GitHub integration, master logs and presentation |
+| **Anvesh Raman** (Group Lead) | `server.js`,`cart.js`,`checkout.js`,`checkout.html`,`package.js`, GitHub integration, master logs and presentation |
 | **Khushi** | `index.html` and `styles.css` (UI and WCAG overrides) |
 | **Atul Dhakad** | `app.js` (rendering, fallback and privacy clean-up) |
 | **Chanchal** | `menu/menu.json` (12 items, FSSAI/GST and nutrition maths) |
