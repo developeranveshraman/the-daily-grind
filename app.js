@@ -284,15 +284,15 @@ document.addEventListener("DOMContentLoaded", () => {
     let data;
 
     try {
-      data = await fetchJSON(API_URL);
+      data = await fetchJSON(STATIC_MENU_URL);
     } catch (apiError) {
       console.warn(
-        `Menu API unavailable. Falling back to "${STATIC_MENU_URL}".`,
+        `Static menu unavailable. Falling back to "${API_URL}".`,
         apiError
       );
 
       try {
-        data = await fetchJSON(STATIC_MENU_URL);
+        data = await fetchJSON(API_URL);
       } catch (fallbackError) {
         console.error(
           "Unable to load menu from API or static fallback.",
