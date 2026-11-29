@@ -665,3 +665,7 @@ h3 {
 .form-error{min-height:1.2rem;margin:0 0 .75rem;color:var(--error-text)}
 .order-done{max-width:560px;margin:2rem auto;text-align:center}
 @media (max-width:760px){.checkout-grid{grid-template-columns:1fr}.cart-line{grid-template-columns:48px 1fr auto}.cart-line__sum{grid-column:3}}
+
+.nav-actions{display:flex;align-items:center;gap:.75rem}
+.cart-drawer{visibility:hidden;transition:transform var(--transition),visibility 0s linear .25s}
+.cart-drawer.open{visibility:visible;transition-delay:0s}
