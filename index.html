@@ -11,6 +11,7 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <script src="cart.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -32,7 +33,10 @@
         <li><a href="#menu-section">Menu</a></li>
       </ul>
 
-      <a href="#menu-section" class="btn btn-primary">Explore Menu</a>
+      <div class="nav-actions">
+        <button type="button" id="cart-toggle" class="cart-toggle" aria-expanded="false" aria-controls="cart-drawer">Cart<span id="cart-count">0</span></button>
+        <a href="#menu-section" class="btn btn-primary">Explore Menu</a>
+      </div>
     </nav>
   </header>
 
@@ -208,5 +212,16 @@
       <p>Bidholi, Dehradun, Uttarakhand &bull; Est. 2026</p>
     </div>
   </footer>
+
+  <!-- Cart drawer -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true" aria-label="Shopping cart">
+    <header><h2>Your Cart</h2><button type="button" class="close" data-close-cart aria-label="Close cart">&times;</button></header>
+    <div id="cart-lines"></div>
+    <footer>
+      <div class="cart-total-row"><span>Total (incl. GST)</span><strong id="cart-total">₹0</strong></div>
+      <a href="checkout.html" id="cart-checkout" class="btn btn-primary">Checkout</a>
+    </footer>
+  </aside>
+  <div class="cart-backdrop" data-close-cart></div>
 </body>
 </html>
