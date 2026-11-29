@@ -1,7 +1,7 @@
 [
   {
     "id": "menu_01",
-    "image_path": "assets/image/menu_01.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-22%20at%206.11.50%20PM.jpeg",
     "name": "Classic Cappuccino",
     "category": "Coffee",
     "description": "Rich espresso shot with perfectly steamed milk and a deep layer of micro-foam.",
@@ -30,7 +30,7 @@
   },
   {
     "id": "menu_02",
-    "image_path": "assets/image/menu_02.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-22%20at%206.11.50%20PM%20(1).jpeg",
     "name": "Cafe Latte",
     "category": "Coffee",
     "description": "Smooth espresso with creamy steamed milk and a light dusting of cocoa.",
@@ -59,7 +59,7 @@
   },
   {
     "id": "menu_03",
-    "image_path": "assets/image/menu_03.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-22%20at%206.11.50%20PM%20(2).jpeg",
     "name": "Himalayan Tulsi Green Tea",
     "category": "Tea",
     "description": "Locally sourced organic green tea infused with fresh holy basil and mountain honey.",
@@ -88,7 +88,7 @@
   },
   {
     "id": "menu_04",
-    "image_path": "assets/image/menu_04.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-22%20at%206.11.51%20PM.jpeg",
     "name": "Himalayan Salt Caramel Macchiato",
     "category": "Coffee",
     "description": "Espresso layered with steamed milk, vanilla syrup, and local pink Himalayan salt caramel drizzle.",
@@ -117,7 +117,7 @@
   },
   {
     "id": "menu_05",
-    "image_path": "assets/image/menu_05.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-22%20at%206.11.51%20PM%20(1).jpeg",
     "name": "Almond Croissant",
     "category": "Bakery",
     "description": "Flaky, buttery pastry filled with sweet almond frangipane and topped with toasted almonds.",
@@ -146,7 +146,7 @@
   },
   {
     "id": "menu_06",
-    "image_path": "assets/image/menu_06.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.04%20AM%20(2).jpeg",
     "name": "Banana Walnut Muffin",
     "category": "Bakery",
     "description": "Freshly baked muffin made with overripe bananas and crunchy hill walnuts.",
@@ -175,7 +175,7 @@
   },
   {
     "id": "menu_07",
-    "image_path": "assets/image/menu_07.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.02%20AM.jpeg",
     "name": "Cinnamon Roll",
     "category": "Bakery",
     "description": "Warm, gooey cinnamon roll topped with rich cream cheese frosting.",
@@ -204,7 +204,7 @@
   },
   {
     "id": "menu_08",
-    "image_path": "assets/image/menu_08.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.03%20AM.jpeg",
     "name": "Blueberry Scone",
     "category": "Bakery",
     "description": "Crumbly and buttery traditional scone studded with fresh blueberries.",
@@ -233,7 +233,7 @@
   },
   {
     "id": "menu_09",
-    "image_path": "assets/image/menu_09.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.03%20AM%20(1).jpeg",
     "name": "Gahat Dal Soup",
     "category": "Pahadi Specials",
     "description": "A comforting, rustic soup made from traditional Pahari horse gram (Gahat), tempered with wild mustard seeds.",
@@ -262,7 +262,7 @@
   },
   {
     "id": "menu_10",
-    "image_path": "assets/image/menu_10.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.03%20AM%20(2).jpeg",
     "name": "Mandua Roti & Sisunak Saag",
     "category": "Pahadi Specials",
     "description": "Finger millet (Mandua) flatbread served alongside traditional nettle leaf (Kandalee/Sisunak) mash with a dollop of ghee.",
@@ -291,7 +291,7 @@
   },
   {
     "id": "menu_11",
-    "image_path": "assets/image/menu_11.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.03%20AM%20(3).jpeg",
     "name": "Kandalee Ka Saag Sandwich",
     "category": "Pahadi Specials",
     "description": "A modern fusion of stinging nettle greens cooked with local spices, sandwiched in toasted multigrain sourdough.",
@@ -320,7 +320,7 @@
   },
   {
     "id": "menu_12",
-    "image_path": "assets/image/menu_12.webp",
+    "image_path": "assets/image/WhatsApp%20Image%202026-11-24%20at%2010.33.04%20AM.jpeg",
     "name": "Bal Mithai Cheesecake",
     "category": "Pahadi Specials",
     "description": "New York style cheesecake topped with an authentic Almora Bal Mithai crumble and roasted sugar balls.",
