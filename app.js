@@ -195,6 +195,23 @@ document.addEventListener("DOMContentLoaded", () => {
       reviews
     );
 
+    const addBtn = document.createElement("button");
+    addBtn.type = "button";
+    addBtn.className = "btn btn-primary menu-card__add";
+    addBtn.textContent = "Add to cart";
+    addBtn.addEventListener("click", () => {
+      DG.add({
+        id: item.id,
+        name: item.name,
+        price: Number(item.total_price_inr) || 0,
+        image: item.image_path || "",
+      });
+      document.dispatchEvent(new CustomEvent("cart:add"));
+      addBtn.textContent = "Added \u2713";
+      setTimeout(() => (addBtn.textContent = "Add to cart"), 1200);
+    });
+    content.appendChild(addBtn);
+
     card.append(image, content);
 
     return card;
