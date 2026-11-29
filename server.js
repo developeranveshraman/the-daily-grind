@@ -23,6 +23,10 @@ const PUBLIC_ROOT_FILES = new Map([
   ['/index.html', 'index.html'],
   ['/styles.css', 'styles.css'],
   ['/app.js', 'app.js'],
+  ['/cart.js', 'cart.js'],
+  ['/checkout.html', 'checkout.html'],
+  ['/checkout.js', 'checkout.js'],
+  ['/menu/menu.json', 'menu/menu.json'],
 ]);
 
 // Disable Express fingerprinting header
